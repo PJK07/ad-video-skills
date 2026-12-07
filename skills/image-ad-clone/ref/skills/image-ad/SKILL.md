@@ -1,7 +1,6 @@
 ---
 name: image-ad
-description: >-
-  Generate standalone static Meta/Instagram image-ad creatives on any connected image generator (Higgsfield by default) using a 37-template ad prompt library. Picks the model per template: ChatGPT Image for typography-heavy and UI-mimicry ads (chat threads, comparison tables, fake search results, iOS dialogs, Slack snapshots, Apple Notes lists); Nano Banana for photoreal, lifestyle, multi-reference, handheld-object and clay-texture ads (sticky-note flatlays, held signs, lifestyle portraits, ingredient collages, OOH photography). Auto-applies no-platform-chrome, edge-safe and text-fidelity guards. Use when the user asks for a static image ad, Meta image creative, "gpt image ad", "nano banana ad", or ad image variants.
+description: "Generate standalone static Meta/Instagram image-ad creatives on any connected image generator (Higgsfield by default) using a 37-template ad prompt library. Picks the model per template: ChatGPT Image for typography-heavy and UI-mimicry ads (chat threads, comparison tables, fake search results, iOS dialogs, Slack snapshots, Apple Notes lists); Nano Banana for photoreal, lifestyle, multi-reference, handheld-object and clay-texture ads (sticky-note flatlays, held signs, lifestyle portraits, ingredient collages, OOH photography). Auto-applies no-platform-chrome, edge-safe and text-fidelity guards. Use when the user asks for a static image ad, Meta image creative, \"gpt image ad\", \"nano banana ad\", or ad image variants."
 ---
 
 # image-ad (any provider)

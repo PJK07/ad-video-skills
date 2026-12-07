@@ -1,7 +1,6 @@
 ---
 name: generate-youtube-thumbnail
-description: >-
-  Generate high-CTR YouTube thumbnails using Nano Banana 2 (or any image model) on a connected generator, Higgsfield by default. Handles reference image upload, character likeness alignment, proven CTR-tested prompt formulas, and parallel batch generation. Use when the user asks to create a YouTube thumbnail, video thumbnail, A/B test thumbnail variations, or refers to thumbnail design with their face, brand assets, or product photos.
+description: "Generate high-CTR YouTube thumbnails using Nano Banana 2 (or any image model) on a connected generator, Higgsfield by default. Handles reference image upload, character likeness alignment, proven CTR-tested prompt formulas, and parallel batch generation. Use when the user asks to create a YouTube thumbnail, video thumbnail, A/B test thumbnail variations, or refers to thumbnail design with their face, brand assets, or product photos."
 ---
 
 # Generate YouTube Thumbnail

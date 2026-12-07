@@ -1,7 +1,6 @@
 ---
 name: ai-ad-video
-description: >-
-  Plans, prompts and generates AI marketing videos and images on any connected generator (Higgsfield by default; also fal.ai, Kling, ElevenLabs or others listed in PROVIDERS.md). Covers Seedance 2.0/2.5, Kling, Veo 3.1, Grok Video, Nano Banana and ChatGPT Image: UGC selfie ads, product hero, premium reveal, lookbook, feature walkthrough, influencer recreation, product showcase, character sheets, Pixar-style and claymation ads, captions, and cloning an existing ad. Use when the user wants an AI video ad, UGC ad, product video, AI influencer, b-roll, or names Seedance, Kling, Veo, Sora, Nano Banana, Higgsfield.
+description: "Plans, prompts and generates AI marketing videos and images on any connected generator (Higgsfield by default; also fal.ai, Kling, ElevenLabs or others listed in PROVIDERS.md). Covers Seedance 2.0/2.5, Kling, Veo 3.1, Grok Video, Nano Banana and ChatGPT Image: UGC selfie ads, product hero, premium reveal, lookbook, feature walkthrough, influencer recreation, product showcase, character sheets, Pixar-style and claymation ads, captions, and cloning an existing ad. Use when the user wants an AI video ad, UGC ad, product video, AI influencer, b-roll, or names Seedance, Kling, Veo, Sora, Nano Banana, Higgsfield."
 ---
 
 # AI ad video (any provider)
